@@ -34,8 +34,8 @@ Base URL: `http://127.0.0.1:8000`
 
 `GET /read` (Retrieve all stored notes)
 
-`POST /update/{id_url}` (Update an existing note by ID; JSON body: `id`, `title`, and `note`)
+`POST /update/{id}` (Update an existing note by ID; JSON body: `id`, `title`, and `note`)
 
-`DELETE /delete/{id_del}` (Delete a note by ID)
+`DELETE /delete/{id}` (Delete a note by ID)
 
 *(The endpoints can be tested under `/docs`)*
