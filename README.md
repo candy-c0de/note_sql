@@ -1,5 +1,5 @@
 # note_sql
-This project is very similar to my `notizen_api` repo, but includes other features, SQL integration, and uses English throughout.
+This project is very similar to my `notizen_api` repo, but includes other features, SQL integration (SQLite), and uses English throughout.
 
 ## Installation
 
