@@ -1,4 +1,4 @@
-# notes_api
+# note_sql
 This project is very similar to my `notizen_api` repo, but includes additional features, SQL integration, and uses English throughout.
 
 ## Installation
