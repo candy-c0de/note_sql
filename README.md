@@ -1,5 +1,5 @@
 ## notes_api
-This project is very similar to my `notiz.api` repo, but includes additional features, SQL integration, and uses English throughout.
+This project is very similar to my `notizen_api` repo, but includes additional features, SQL integration, and uses English throughout.
 
 # Installation
 
