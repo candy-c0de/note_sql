@@ -1,7 +1,7 @@
-## notes_api
+# notes_api
 This project is very similar to my `notizen_api` repo, but includes additional features, SQL integration, and uses English throughout.
 
-# Installation
+## Installation
 
 Note: All commands are intended for Linux.
 
@@ -26,7 +26,7 @@ Start Uvicorn (in the same directory where `main.py` is located):
 uvicorn main:app --reload
 ```
 
-# Usage
+## Usage
 
 Base URL: `http://127.0.0.1:8000`
 
